@@ -8,6 +8,8 @@
 |-------|-------------|
 | `reddit-cultivate` | Find rising posts, draft value-first comments, build karma automatically |
 | `reddit-post` | Submit text/link posts to any subreddit with flair support |
+| `subreddit-deep-research` | Pre-campaign community due-diligence for any brand: six-dimension subreddit universe, high-upvote-logic analysis, rules crawl, and a two-gate (sub-rules + FTC disclosure) brand/link policy matrix |
+| `reddit-creator-deploy` | Turn a KOL roster + subreddit fit into a KOL/KOC two-layer deployment matrix + persona cards (disclosed-creator compliance baked in) |
 
 ## Why AppleScript?
 

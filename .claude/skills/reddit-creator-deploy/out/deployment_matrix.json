@@ -1,0 +1,74 @@
+{
+ "brand": "AcmeGear",
+ "products": [
+  "兔笼",
+  "快装板",
+  "监视器支架",
+  "补光灯",
+  "EDC工具"
+ ],
+ "n_creators": 5,
+ "n_kol": 2,
+ "n_koc": 3,
+ "max_per_sub": 3,
+ "saturated_subs": {},
+ "rows": [
+  {
+   "handle": "u/(cine-shooter)",
+   "layer": "KOL",
+   "geo": "SG",
+   "main_sub": "FX3",
+   "secondary_subs": [
+    "cinematography",
+    "Filmmakers"
+   ],
+   "cadence": "1 帖 / 2-3 周 + 每周 3-5 真实评论",
+   "disclosure": "披露式送测大使:每条相关内容明示与 AcmeGear 的关系(FTC)",
+   "profession": "电影感摄像师(FX3+AcmeGear兔笼)"
+  },
+  {
+   "handle": "u/(wedding-solo)",
+   "layer": "KOL",
+   "geo": "SG",
+   "main_sub": "WeddingVideography",
+   "secondary_subs": [
+    "videography"
+   ],
+   "cadence": "1 帖 / 2-3 周 + 每周 3-5 真实评论",
+   "disclosure": "披露式送测大使:每条相关内容明示与 AcmeGear 的关系(FTC)",
+   "profession": "婚礼商业单兵(FX3/A7IV)"
+  },
+  {
+   "handle": "u/(edc-photog)",
+   "layer": "KOC",
+   "geo": "SG",
+   "main_sub": "EDC",
+   "secondary_subs": [
+    "ManyBaggers"
+   ],
+   "cadence": "评论为主(每周 3-4) + 1 帖 / 3 周",
+   "disclosure": "披露式送测大使:每条相关内容明示与 AcmeGear 的关系(FTC)",
+   "profession": "EDC摄影玩家"
+  },
+  {
+   "handle": "u/(sony-user)",
+   "layer": "KOC",
+   "geo": "海外",
+   "main_sub": "SonyAlpha",
+   "secondary_subs": [],
+   "cadence": "评论为主(每周 3-4) + 1 帖 / 3 周",
+   "disclosure": "披露式送测大使:每条相关内容明示与 AcmeGear 的关系(FTC)",
+   "profession": "索尼A7IV自购用户"
+  },
+  {
+   "handle": "u/(gopro-player)",
+   "layer": "KOC",
+   "geo": "海外",
+   "main_sub": "gopro",
+   "secondary_subs": [],
+   "cadence": "评论为主(每周 3-4) + 1 帖 / 3 周",
+   "disclosure": "披露式送测大使:每条相关内容明示与 AcmeGear 的关系(FTC)",
+   "profession": "GoPro真玩家"
+  }
+ ]
+}

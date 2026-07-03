@@ -1,0 +1,8 @@
+{"category":"camera support & accessories","subreddits":["cinematography","FX3","videography","EDC","gopro","SonyAlpha"],
+ "reddit_native":[
+  {"handle":"u/(cine-shooter)","tier":"A","subreddits":["cinematography","FX3","Filmmakers"],"geo":"SG","profession":"电影感摄像师(FX3+AcmeGear兔笼)","signals":{"upvotes_total":420,"n_contributions":8}},
+  {"handle":"u/(wedding-solo)","tier":"A","subreddits":["videography","WeddingVideography"],"geo":"SG","profession":"婚礼商业单兵(FX3/A7IV)","signals":{"upvotes_total":260}},
+  {"handle":"u/(edc-photog)","tier":"B","subreddits":["EDC","ManyBaggers"],"geo":"SG","profession":"EDC摄影玩家","signals":{"upvotes_total":40,"n_contributions":5}},
+  {"handle":"u/(sony-user)","tier":"B","subreddits":["SonyAlpha"],"geo":"海外","profession":"索尼A7IV自购用户","signals":{"upvotes_total":30}},
+  {"handle":"u/(gopro-player)","tier":"B","subreddits":["gopro"],"geo":"海外","profession":"GoPro真玩家","signals":{"upvotes_total":25}}
+ ]}
