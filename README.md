@@ -1,6 +1,6 @@
 # Claude Skill: Reddit Automation (AppleScript)
 
-**Grow your Reddit presence on autopilot** — using AppleScript to control your real Chrome browser. Undetectable by Reddit's anti-bot systems.
+**Grow your Reddit presence on autopilot** — using AppleScript to control your real Chrome browser.
 
 ## What's Inside
 
